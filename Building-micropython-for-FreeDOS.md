@@ -24,4 +24,4 @@ FreeDOS build based on unix build and use [djgpp](http://www.delorie.com/djgpp/)
     cat CWSDSTUB.EXE micropython_freedos > upython.exe
     ```
 
-You can change extender options for `upython.exe` with `CWSPARAM.EXE`
+You can change extender options for `upython.exe` with `CWSPARAM.EXE`. Binaries are available at [micropython-freedos ad-hoc module repo](https://github.com/pohmelie/micropython-freedos) since [official site](http://homer.rice.edu/~sandmann/cwsdpmi) is down sometimes.
