@@ -9,7 +9,7 @@ FreeDOS build based on unix build and use [djgpp](http://www.delorie.com/djgpp/)
     ```
     You probably will need to view [build-djgpp](https://github.com/andrewwutw/build-djgpp) readme for prereqs and version number.
 
-2. Build micropython.
+2. Building micropython.
 
     ```
     git clone https://github.com/micropython/micropython
