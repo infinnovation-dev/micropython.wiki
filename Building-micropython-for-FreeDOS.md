@@ -1,4 +1,4 @@
-FreeDOS build based on unix build and use [djgpp](http://www.delorie.com/djgpp/) as cross-compiler. Build process tested with linux ubuntu 14.04, but should work fine with other *nix operating systems. Since resulting micropython binary is bigger than than DOS can hold, DOS extender should be used. This tutorial is based on [CWSDPMI](https://en.wikipedia.org/wiki/CWSDPMI) DOS extender and awesome [build-djgpp](https://github.com/andrewwutw/build-djgpp).
+FreeDOS build based on unix build and use [djgpp](http://www.delorie.com/djgpp/) as cross-compiler. Build process tested with linux ubuntu 14.04, but should work fine with other *nix operating systems. Since resulting micropython binary is bigger than DOS can hold, DOS extender should be used. This tutorial is based on [CWSDPMI](https://en.wikipedia.org/wiki/CWSDPMI) DOS extender and awesome [build-djgpp](https://github.com/andrewwutw/build-djgpp).
 
 1. Building djgpp via build-djgpp project.
 
