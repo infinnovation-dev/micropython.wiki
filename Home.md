@@ -7,3 +7,6 @@ This wiki is mainly for information about the port of MicroPython to the [mbed c
 
 * [[Supported Boards]]
 * [[Customising the Build]]
+* Available modules
+ * [[machine|Module machine]]
+
