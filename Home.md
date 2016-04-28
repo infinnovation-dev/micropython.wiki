@@ -4,4 +4,5 @@ For general information about MicroPython, see the [MicroPython](http://micropyt
 
 We will try to add information about the port here.
 
-[[Supported Boards]]
+* [[Supported Boards]]
+* [[Customising the Build]]
