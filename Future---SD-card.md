@@ -1,4 +1,5 @@
 There is not yet support for files storage on an SD card, for those boards which have one.
+This would be very useful, especially for storing python modules.
 
 Possible approaches are:
 
