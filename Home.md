@@ -13,7 +13,7 @@ This wiki is for information about the port of MicroPython to the [mbed classic 
 * [[Supported Boards]]
 * [[Customising the Build]]
 * Available modules
- * [[mbed|Modulle: mbed]]
+ * [[mbed|Module: mbed]]
  * pins
  * [[machine|Module: machine]]
  * Standard: sys, ustruct, ...
