@@ -19,8 +19,12 @@ Set the pin output (1 or 0)
 #### _value_ = _d_.read()
 Read the value last written
 
+#### _b_ = _d_.is_connected()
 
-### _d_ = DigitalIn(_pin_)
+### _d_ = DigitalIn(_pin_[, _pinmode_])
+#### _v_ = _d_.read()
+#### _d_.mode(_pinmode_)
+#### _b_ = _d_.is_connected()
 
 
 ### _s_ = Serial(_txpin_, _rxpin_)
