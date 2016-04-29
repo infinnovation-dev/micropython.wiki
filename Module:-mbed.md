@@ -10,13 +10,25 @@ Delay for the given number of microseconds
 
 
 ## Classes
-### _do_ = DigitalOut(_pin_)
+### _d_ = DigitalOut(_pin_)
 A GPIO output pin
 
-#### _do_.write(_value_)
+#### _d_.write(_value_)
 Set the pin output (1 or 0)
 
-#### _value_ = _do_.read()
+#### _value_ = _d_.read()
 Read the value last written
 
-### _di_ = DigitalIn(_pin_)
+
+### _d_ = DigitalIn(_pin_)
+
+
+### _s_ = Serial(_txpin_, _rxpin_)
+#### _s_.baud(_baudrate_)
+#### _s_.format(_bits_, _parity_, _stop_bits_)
+#### _b_ = _s_.readable()
+#### _b_ = _s_.writeable()
+#### _s_.send_break()
+#### _s_.putc(_char_)
+#### _s_.puts(_string_)
+#### _c_ = _s_.getc()
